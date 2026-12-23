@@ -17,6 +17,14 @@ A mobile-first progressive web app for workout planning, guided sessions, and pr
 
 FORGE is an active personal project. The production repository remains private; a public case study is planned.
 
+### FM Food Finder · Product discovery
+
+A Fargo–Moorhead mobile food discovery concept for food trucks, pop-ups, and mobile vendors. Early product planning focuses on reducing vendor effort: a one-tap location and open-status workflow, fresh menu and hours information, and a customer map with directions. Currently in discovery and validation, not yet launched.
+
+### Street Sessions · Photography operations
+
+A Cyphergallery workflow designed around walk-up and scheduled portraits, package selection, intake, payment, on-site photo printing, and private gallery delivery. The web-based customer journey has been designed; the next step is a mobile-first operator app to coordinate sessions and track fulfillment in the field.
+
 ---
 
 ## Technical development
